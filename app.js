@@ -1,5 +1,7 @@
 const button = document.querySelector("#body");
 
+const heading = document.querySelector('.head')
+
 button.addEventListener('click',()=>{
     console.log('button was clicked')
     function getRandomColor() {
@@ -11,4 +13,9 @@ button.addEventListener('click',()=>{
     }
 
     document.body.style.backgroundColor = getRandomColor();
+    heading.style.color = getRandomColor()
 })
+
+
+
+

@@ -32,3 +32,24 @@ body {
 .glow-btn:active {
   transform: scale(0.95);
 }
+
+/* .container{
+    height: 5rem;
+    width: 100%;
+    background-color: blue;
+    border-radius: 2rem;
+    box-shadow: 5px 5px 15px gray;
+} */
+
+h1:hover {
+  transform: scale(1.1);
+  box-shadow: 
+    0 0 20px #00f5ff,
+    0 0 40px #00f5ff,
+    0 0 60px #ff00c8;
+    border-radius: 1rem;
+}
+
+h1{
+    color: white;
+}

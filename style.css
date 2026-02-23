@@ -1,0 +1,34 @@
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0f172a;
+}
+
+.glow-btn {
+  padding: 15px 40px;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  background: linear-gradient(45deg, #00f5ff, #ff00c8);
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  box-shadow: 0 0 15px #00f5ff;
+}
+
+/* Hover Effect */
+.glow-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 
+    0 0 20px #00f5ff,
+    0 0 40px #00f5ff,
+    0 0 60px #ff00c8;
+}
+
+/* Click Effect */
+.glow-btn:active {
+  transform: scale(0.95);
+}
